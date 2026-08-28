@@ -54,8 +54,24 @@ javac -version
 
 Si ambos comandos muestran una versión, el JDK se instaló correctamente.
 
+## Instalación de Apache NetBeans
+
+Apache NetBeans es un entorno de desarrollo integrado (IDE) que permite crear,
+editar y ejecutar proyectos Java.
+
+1. Descargar Apache NetBeans desde [netbeans.apache.org](https://netbeans.apache.org/).
+2. Descargar la versión más reciente disponible.
+3. Ejecutar el instalador de Apache NetBeans.
+4. Seleccionar el JDK instalado cuando el instalador lo solicite.
+5. Aceptar las opciones predeterminadas y finalizar la instalación.
+6. Abrir Apache NetBeans para comprobar que inicia correctamente.
+
+### Evidencia de la instalación de Apache NetBeans
+
+![Instalación de Apache NetBeans](image-1.png)
+
 ## Evidencia de la instalación
 
 La siguiente imagen muestra la instalación y configuración realizada:
 
-![Evidencia de instalación de Java](image.png)  
+![Evidencia de instalación de Java](image.png)
